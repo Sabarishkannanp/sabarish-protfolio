@@ -59,7 +59,7 @@ export default function Work({ projects }: { projects: ProjectWithImage[] }) {
   );
 }
 
-function ProjectCard({ project: p }: { project: ProjectWithImage }) {
+export function ProjectCard({ project: p }: { project: ProjectWithImage }) {
   return (
     <article
       data-cursor="View"

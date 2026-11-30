@@ -7,7 +7,8 @@ import CountUp from "./CountUp";
 
 const stats = [
   { to: 6, suffix: "+", label: "Months at Cloud Dreams" },
-  { to: 50, suffix: "+", label: "Projects shipped" },
+  { to: 50, suffix: "+", label: "New websites developed" },
+  { to: 70, suffix: "+", label: "Websites in SEO maintenance" },
   { text: "MCA", label: "Graduate" },
 ] as const;
 
@@ -95,11 +96,11 @@ export default function Hero({ hasPhoto }: { hasPhoto: boolean }) {
         {/* Stats */}
         <div className="container-x relative z-30 order-3 -mt-10 pb-10 lg:absolute lg:inset-x-0 lg:bottom-[9%] lg:mt-0 lg:flex lg:justify-end lg:pb-0 lg:pointer-events-none">
           <div data-build="8" data-build-tool="frame" className="lg:pointer-events-auto">
-            <dl className="grid grid-cols-3 border-t border-line lg:w-[220px] lg:grid-cols-1 lg:border-t-0">
+            <dl className="grid grid-cols-2 border-t border-line sm:grid-cols-4 lg:w-[220px] lg:grid-cols-1 lg:border-t-0">
               {stats.map((s, i) => (
                 <div
                   key={s.label}
-                  className="flex flex-col border-line py-4 pr-2 lg:border-b lg:py-5 lg:pr-0 lg:text-right [&:not(:first-child)]:border-l [&:not(:first-child)]:pl-3 lg:[&:not(:first-child)]:border-l-0 lg:[&:not(:first-child)]:pl-0"
+                  className="flex flex-col border-line py-4 pr-2 lg:border-b lg:py-4 lg:pr-0 lg:text-right [&:nth-child(even)]:border-l [&:nth-child(even)]:pl-3 [&:nth-child(n+3)]:border-t sm:[&:nth-child(n+3)]:border-t-0 sm:[&:not(:first-child)]:border-l sm:[&:not(:first-child)]:pl-3 lg:[&:not(:first-child)]:border-l-0 lg:[&:nth-child(even)]:border-l-0 lg:[&:not(:first-child)]:pl-0 lg:[&:nth-child(even)]:pl-0"
                 >
                   <dt className="order-2 mt-1 text-[11px] uppercase leading-snug tracking-[0.14em] text-mute">{s.label}</dt>
                   <dd className="display order-1 text-[clamp(2rem,5vw,3.25rem)] text-paper">

@@ -1,0 +1,47 @@
+# Sabarish Kannan P — MERN Full Stack Developer
+
+> Sabarish Kannan P is a MERN full stack developer and Software Engineer at Cloud Dreams in Coimbatore, Tamil Nadu, India. He builds fast, responsive, SEO-ready websites and web apps for real businesses.
+
+- Site: https://sabarish-protfolio.vercel.app
+- Location: Coimbatore, India (Asia/Kolkata)
+- Email: sabarishkannanp2004@gmail.com
+- Phone / WhatsApp: +91 88705 48048
+- GitHub: https://github.com/Sabarishkannanp
+- LinkedIn: https://www.linkedin.com/in/sabarish-kannan-p
+- Track record: 50+ new websites developed; 70+ websites under regular SEO maintenance
+- Available for: freelance projects and full-time roles (remote or Coimbatore)
+
+## Services
+
+- Business websites and landing pages
+- React / Next.js web apps and MERN stack (MongoDB, Express, React, Node.js) development
+- PHP websites deployed to cPanel
+- On-page SEO, sitemaps and Schema.org structured data
+- Ongoing SEO maintenance
+
+## Client sites developed at Cloud Dreams
+
+- [3Star Digital Print](https://www.3stardigitalprint.com/): digital and flex printing company — art boards, stickers, visiting cards, banners, packaging
+- [Indore CNC](https://www.indorecnc.com/): hi-tech CNC manufacturing for automotive, railways, energy, defence and EV systems
+- [LAX Theatre Speakers](https://lax.co.in/): cinema-grade theatre speakers, subwoofers, surround systems and amplifiers
+- [Step Nature](https://stepnature.in/): three-generation brand of premium coconut and coir products
+
+## Freelance projects
+
+- [Enclavate](https://enclavate.netlify.app/): NFC business cards, Google review standees and digital profiles
+- [Caleb Daniel U](https://caleb-daniel.netlify.app): portfolio for a digital marketing team lead and SEO specialist in Madurai
+- [Mouli Prasanth](https://mouli-portfolio-beta.vercel.app): portfolio for a UI/UX and graphic designer from Salem (Next.js)
+- [Mohammed Paseem](https://fasim-portfolio.vercel.app/): portfolio for a digital and performance marketing specialist (Next.js)
+- [Dinesh weds Oviya](https://wedding-9kt9.netlify.app): animated Tamil–English wedding invitation website
+
+## Other projects
+
+- [Windows Charm](https://sabarishcharm.netlify.app/): desktop charms for Windows with rope physics (C#, .NET, WPF)
+- [Nisha Home Stay](https://www.nishahomestay.com/): homestay website near Isha Yoga Center, with SEO and Google ranking fixes
+- [Bottle](https://sabarish-bottle-task.netlify.app/): animated product landing page
+- [Resume Builder](https://psk-resume-bulider.netlify.app/): live resume preview with PDF/JPG export
+
+## Experience
+
+- 2026 — Software Engineer, Cloud Dreams, Coimbatore: client websites (PHP, React/Vite, HTML/CSS/JS), SEO and structured data, cPanel deployment, internal tools
+- 2025 — MERN Stack Development Certification, Pumo Technovation, Coimbatore

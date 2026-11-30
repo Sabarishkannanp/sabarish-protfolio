@@ -337,7 +337,10 @@ export function runPreloader(opts: PreloaderOptions = {}): () => void {
   const finish = () => {
     if (done) return; done = true;
     removeEventListener("keydown", onKey);
-    showAll();
+    // only reveal the intro's own elements: showAll() would also un-hide the sections
+    // watchSections() is still holding, so they'd pop in and then get "built" again on scroll
+    els.forEach(show);
+    document.documentElement.classList.remove("cp-pre");
     document.documentElement.style.overflow = prevOverflow;
     [cover, wash, bar, layer, badge].forEach((n) => n.classList.add("cp-out"));
     setTimeout(() => [cover, wash, bar, layer, badge].forEach((n) => n.remove()), 650);

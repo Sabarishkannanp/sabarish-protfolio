@@ -65,6 +65,7 @@ export default function CursorPreloader({
     // measure after fonts are ready (max 1.2s wait)
     Promise.all([hydrated, Promise.race([document.fonts?.ready, new Promise((r) => setTimeout(r, 1200))])]).then(() => {
       if (!alive) return;
+      clearTimeout(safety); // the intro now owns the reveal; a late safety showAll() broke the build mid-way
       start();
       stopSections = watchSections({ accent });
     });

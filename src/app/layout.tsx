@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: { default: title, template: `%s — ${site.name}` },
   description: site.description,
-  keywords: ["Sabarish Kannan P", "MERN full stack developer", "MERN stack developer", "Next.js developer", "React developer", "Coimbatore", "web developer portfolio"],
+  keywords: ["Sabarish Kannan P", "MERN full stack developer", "MERN stack developer", "Next.js developer", "React developer", "Coimbatore", "web developer Coimbatore", "website developer Coimbatore", "Cloud Dreams", "SEO web developer", "web developer portfolio"],
   authors: [{ name: site.name, url: site.url }],
   creator: site.name,
   alternates: { canonical: "/" },
@@ -41,16 +41,44 @@ export const viewport: Viewport = {
   colorScheme: "dark",
 };
 
-const personJsonLd = {
+const jsonLd = {
   "@context": "https://schema.org",
-  "@type": "Person",
-  name: site.name,
-  url: site.url,
-  image: `${site.url}/hero.png`,
-  jobTitle: site.role,
-  address: { "@type": "PostalAddress", addressLocality: "Coimbatore", addressCountry: "IN" },
-  knowsAbout: ["MERN stack", "Next.js", "React", "Node.js", "MongoDB", "Responsive web design", "SEO"],
-  sameAs: [site.github, site.linkedin, site.instagram],
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": `${site.url}/#person`,
+      name: site.name,
+      url: site.url,
+      image: `${site.url}/hero.png`,
+      email: `mailto:${site.email}`,
+      telephone: site.phone,
+      jobTitle: "Software Engineer",
+      description: site.description,
+      worksFor: { "@type": "Organization", name: "Cloud Dreams", address: { "@type": "PostalAddress", addressLocality: "Coimbatore", addressCountry: "IN" } },
+      address: { "@type": "PostalAddress", addressLocality: "Coimbatore", addressRegion: "Tamil Nadu", addressCountry: "IN" },
+      knowsAbout: ["MERN stack", "MongoDB", "Express.js", "React", "Next.js", "Node.js", "PHP", "Responsive web design", "SEO", "Schema.org structured data"],
+      hasCredential: { "@type": "EducationalOccupationalCredential", name: "MERN Stack Development Certification", recognizedBy: { "@type": "Organization", name: "Pumo Technovation" } },
+      // instagram is still a TODO placeholder in site.ts, so it's left out on purpose
+      sameAs: [site.github, site.linkedin],
+    },
+    {
+      "@type": "WebSite",
+      "@id": `${site.url}/#website`,
+      url: site.url,
+      name: `${site.name} — Portfolio`,
+      inLanguage: "en-IN",
+      publisher: { "@id": `${site.url}/#person` },
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": `${site.url}/#profile`,
+      url: site.url,
+      name: title,
+      isPartOf: { "@id": `${site.url}/#website` },
+      mainEntity: { "@id": `${site.url}/#person` },
+      dateModified: new Date().toISOString(),
+    },
+  ],
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
@@ -64,7 +92,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
       <body>
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd).replace(/</g, "\\u003c") }}
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
         />
         {children}
         {/* Live site: intro once per browser tab. Local `npm run dev`: every refresh. */}

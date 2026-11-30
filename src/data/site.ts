@@ -5,9 +5,9 @@ export const site = {
   firstName: "Sabarish",
   lastName: "Kannan P.",
   role: "MERN Full Stack Developer",
-  tagline: "I build fast, responsive websites and web apps for real businesses.",
+  tagline: "50+ websites built and 70+ under SEO maintenance for real businesses.",
   description:
-    "Sabarish Kannan P — MERN full stack developer from Coimbatore, India. I build fast, responsive websites and web apps for real businesses.",
+    "Sabarish Kannan P — MERN full stack developer from Coimbatore, India. 50+ websites built and 70+ under SEO maintenance for real businesses.",
 
   // Live domain (used by metadataBase for canonical URL + Open Graph image)
   url: "https://sabarish-protfolio.vercel.app",
