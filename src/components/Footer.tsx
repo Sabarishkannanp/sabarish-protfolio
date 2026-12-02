@@ -45,7 +45,7 @@ export default function Footer() {
                 <a
                   href={href}
                   target="_blank"
-                  rel="noopener noreferrer"
+                  rel="me noopener noreferrer"
                   aria-label={`${label} (opens in new tab)`}
                   className="grid h-11 w-11 place-items-center rounded-full border border-white/40 transition-colors hover:bg-white hover:text-red"
                 >

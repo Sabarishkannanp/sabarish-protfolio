@@ -20,7 +20,7 @@ export const site = {
   github: "https://github.com/Sabarishkannanp",
   githubLabel: "github.com/Sabarishkannanp",
   linkedin: "https://www.linkedin.com/in/sabarish-kannan-p",
-  instagram: "https://www.instagram.com/your-handle", // TODO
+  instagram: "https://www.instagram.com/sabxrish._",
 
   resumeUrl: "/resume.pdf", // put resume.pdf in /public
   location: "Coimbatore, India",
